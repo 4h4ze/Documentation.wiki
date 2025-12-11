@@ -34,5 +34,11 @@ classDiagram
         +boolean completed
         +complete()
     }
+    class Categories {
+       +int id
+       +string title
+       +complete()
+    }
     User "1" --> "*" Task : owns
+    Catégories "1" --> "*" Task : owns
 ```
