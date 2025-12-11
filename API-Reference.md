@@ -1,5 +1,5 @@
 ## Diagramme de séquence
-Un diagramme de séquence montre comment les objects ou composant d'un systheme interagissent dans le temps. Il représente les messages échangés entrer les patricipants (acteurs ou systèmes) sous forme de flèche verticales et horizontales.
+Un diagramme de séquence montre comment les objets ou composants d'un système interagissent dans le temps. Il représente les messages échangés entre les participants (acteurs ou systèmes) sous forme de flèches verticales et horizontales.
 
 ```mermaid
 sequenceDiagram
@@ -11,4 +11,28 @@ sequenceDiagram
     API->>Database: INSERT user
     Database-->>API: User created
     API-->>Client: 201 Created
+```
+
+
+
+## Un diagramme de classe 
+
+Un diagramme de classe représente les objets d'un système, leurs attributs, leurs méthodes et les relations entre eux.
+
+```mermaid
+classDiagram
+    class User {
+        +int id
+        +string name
+        +string email
+        +login()
+        +logout()
+    }
+    class Task {
+        +int id
+        +string title
+        +boolean completed
+        +complete()
+    }
+    User "1" --> "*" Task : owns
 ```
